@@ -1,0 +1,32 @@
+# .NET / C#
+**/bin/
+**/obj/
+**/out/
+**/out_check/
+
+# Visual Studio / Rider
+**/.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.cache
+*.pid
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local assistant metadata
+.trellis/
+.agents/
+AGENTS.md

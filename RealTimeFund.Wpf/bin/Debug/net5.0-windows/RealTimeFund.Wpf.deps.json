@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "RealTimeFund.Wpf/1.0.0": {
+        "runtime": {
+          "RealTimeFund.Wpf.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RealTimeFund.Wpf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
